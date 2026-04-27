@@ -1,0 +1,74 @@
+html{
+    background-color: #333232;
+    height: 100%;
+}
+
+h1{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;  
+}
+
+/* #total-bill{
+    grid-area: total-bill;
+    height: 25px;
+    width: 250px;
+}
+#btn{
+    grid-area: total-bill;
+    height: 25px;
+    width: auto;
+} */
+
+
+
+
+#container{
+    height: 325px;
+    width: 350px;
+    background-color:#f5e4c3;
+    display: grid;
+    grid-template-columns:100px 1fr;
+    grid-template-rows: 75px 75px 75px 75px;
+
+    grid-template-areas: 
+    ".bill-amount"
+    ".tip-parcentage"
+    ".tip-amount"
+    ".total-bill"
+    "btn btn";
+    margin: 0 auto;
+    border: 5px solid #88b169;
+    padding: 25px; 
+    
+}
+
+#bill-amount{
+    grid-area: tip-amount;
+    height: 25px;
+    width: 250px;
+}
+
+#tip-Parcentage{
+    grid-area: tip-percentage;
+    height: 25px;
+    width: 250px;
+
+}
+
+#tip-amount{
+    grid-area: tip-amount;
+    height: 25px;
+    width: 250px;
+
+}
+#total-bill{
+    grid-area: total-bill;
+    height: 25px;
+    width: 250px;
+}
+
+#btn{
+    grid-area: btn;
+    height: 25px;
+}
